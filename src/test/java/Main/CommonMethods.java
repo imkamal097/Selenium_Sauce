@@ -19,7 +19,7 @@ public static WebDriver Driver(String url) {
 	return dr;
 }
 
-public String Excel(int i,int j) throws IOException {
+public static String Excel(int i,int j) throws IOException {
 	String filename="Details.xlsx";
 	String sheetname="sheet1";
 	 FileInputStream fis=new FileInputStream(filename);

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T15:36:18 IST" name="Surefire suite" finished-at="2025-12-04T15:36:27 IST" duration-ms="8911">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T15:36:18 IST" name="Surefire test" finished-at="2025-12-04T15:36:27 IST" duration-ms="8911">
+      <class name="TestNG.Test001">
+        <test-method is-config="true" signature="launch()[pri:0, instance:TestNG.Test001@5bd03f44]" started-at="2025-12-04T15:36:18 IST" name="launch" finished-at="2025-12-04T15:36:22 IST" duration-ms="4312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Test1()[pri:0, instance:TestNG.Test001@5bd03f44]" started-at="2025-12-04T15:36:22 IST" name="Test1" finished-at="2025-12-04T15:36:22 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1 -->
+        <test-method signature="Test2()[pri:0, instance:TestNG.Test001@5bd03f44]" started-at="2025-12-04T15:36:22 IST" name="Test2" finished-at="2025-12-04T15:36:23 IST" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test2 -->
+      </class> <!-- TestNG.Test001 -->
+      <class name="TestNG.Test002">
+        <test-method is-config="true" signature="before()[pri:0, instance:TestNG.Test002@4b0b0854]" started-at="2025-12-04T15:36:23 IST" name="before" finished-at="2025-12-04T15:36:26 IST" duration-ms="3291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method signature="test1()[pri:0, instance:TestNG.Test002@4b0b0854]" started-at="2025-12-04T15:36:26 IST" name="test1" finished-at="2025-12-04T15:36:27 IST" duration-ms="521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+      </class> <!-- TestNG.Test002 -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

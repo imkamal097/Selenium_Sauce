@@ -8,12 +8,12 @@ import org.openqa.selenium.support.PageFactory;
 
 public class CheckoutPOM {
        static WebDriver dr;
-	public CheckoutPOM() {
-		super();
+  public CheckoutPOM(WebDriver dr) {
+	  super();
 		this.dr=dr;
 		PageFactory.initElements(dr,this);
 	}
-  @FindBy(xpath = "//a[@class='shopping_cart_link']/span")
+@FindBy(xpath = "//a[@class='shopping_cart_link']/span")
   WebElement checkoutpage;
   
   @FindBy(xpath = "//button[@id='checkout']")
@@ -25,7 +25,7 @@ public class CheckoutPOM {
   @FindBy(id="last-name")
   WebElement lname;
   
-  @FindBy(id="postal-code")
+  @FindBy(xpath= "//input[@id='postal-code']")
   WebElement pcode;
   
   @FindBy(id="continue")
@@ -50,6 +50,7 @@ public class CheckoutPOM {
 		lname.sendKeys(name2);
 	}
 	public void postalcode(String post) {
+		pcode.click();
 		pcode.sendKeys(post);
 	}
 	public void continuebtn() {
@@ -59,6 +60,6 @@ public class CheckoutPOM {
 		finishbtn.click();
 	}
 	public String success() {
-		return dr.findElement(By.id("back-to-products")).getText();
+		return dr.findElement(By.className("complete-header")).getText();
 	}
 }
